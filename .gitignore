@@ -1,0 +1,4 @@
+.venv
+.idea
+gps_log.txt
+.env
